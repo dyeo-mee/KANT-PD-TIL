@@ -124,7 +124,7 @@
 > 정의한 문제와 가설을 바탕으로 개선안 화면과 프로토타입 제작.  
 > Maze 서비스로 만든 UT를 통해 개선안의 사용성 효과를 검증하고 다음 개선 방향 정하기.
 
-- 진행중: 2026-12-29(화)
+- 진행중: 2026-12-23(수) ~
 
 ---
 - Figma 경쟁사 조사 및 개선안 화면 만들기[ Page: UX 리서치 2차, 4차](https://www.figma.com/design/NFxwsG0bGluQeRyRymJBo5/Figma-%EC%8B%A4%EC%8A%B5%EA%B3%BC%EC%A0%9C_%EA%B9%80%ED%98%84%EA%B2%BD?node-id=17-5546&t=FOv6jgOwJDZQMZUX-1)
