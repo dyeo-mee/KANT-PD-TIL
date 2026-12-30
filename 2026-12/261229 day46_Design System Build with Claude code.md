@@ -21,7 +21,7 @@ Local Variables로 Color, Typography, Spacing 토큰을 만든다.
 - 토큰의 종류
 
     | 토큰 | 관리하는 값 | 예시 |
-    |---|---|
+    |---|---|---|
     | Color | 색상 | Brand, Surface, Text |
     | Typography | 글자 스타일 | Font size, Weight |
     | Spacing | 요소 간 간격 | 4, 8, 16 |
